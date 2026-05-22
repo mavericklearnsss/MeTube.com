@@ -1,0 +1,218 @@
+.header {
+  height: 55px;
+
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+
+  position: fixed;
+  top: 0;
+  left:0;
+  right: 0;
+  background-color: white;
+  border-bottom-width: 1px;
+  border-bottom-style: solid;
+  border-bottom-color: rgb(240, 240, 240);
+
+  z-index: 100;
+}
+
+.left {
+  align-items: center;
+  display: flex;
+}
+.middle {
+  flex: 1;
+  margin-left: 70px;
+  margin-right: 35px;
+  max-width: 500px;
+  display: flex;
+  align-items: center;
+
+}
+.right {
+  display: flex;
+}
+
+.searchbar {
+  flex: 1;
+  width: 0;
+  height: 32px;
+  padding-left: 12px;
+  font-size: 16px;
+    border-width: 1px;
+  border-style: solid;
+  border-color: gray;
+  border-radius: 2px;
+  box-shadow: inset 1px 1px 3px
+  rgba(0, 0, 0, 0.15);
+  justify-content: center;
+  align-items: center;
+}
+
+.searchbar::placeholder {
+  font-family: Roboto, Arial;
+  font-size: 16px;
+}
+
+.search {
+  height: 36px;
+  width: 64px;
+  background-color: rgb(248, 248, 248);
+  border: 1px solid rgb(204, 204, 204);
+  margin-left: -1px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.upload,
+.apps,
+.notification,
+.user {
+  height: 40px;
+  width: 40px;
+  background-color: transparent; 
+  border: none;                  
+  cursor: pointer;               
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+
+/* 1. Base styles for all tooltips */
+.search .tooltip, 
+.voicesearch .tooltip, 
+.upload .tooltip, 
+.apps .tooltip, 
+.notification .tooltip, 
+.user .tooltip {
+  position: absolute;
+  background-color: rgb(96, 96, 96); /* Matches YouTube's exact dark gray */
+  color: white;
+  padding: 6px 8px;
+  border-radius: 2px;
+  font-size: 12px;
+  bottom: -40px; /* Pushes it slightly lower so it doesn't overlap content */
+  opacity: 0;
+  pointer-events: none;
+  white-space: nowrap;
+  transition: opacity 0.15s;
+  font-family: Roboto, Arial;
+}
+
+/* 2. Perfect centering for the square/rectangle buttons */
+.search .tooltip, 
+.upload .tooltip, 
+.apps .tooltip, 
+.notification .tooltip, 
+.user .tooltip {
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* Custom alignment specifically for the round voice search button */
+.voicesearch .tooltip {
+  left: 50%;
+  transform: translateX(-50%);
+  margin-left: 0; /* Ensures no default margins are pushing it away */
+}
+
+
+
+.search:hover .tooltip,
+.voicesearch:hover .tooltip,
+.upload:hover .tooltip,
+.apps:hover .tooltip,
+.notification:hover .tooltip,
+.user:hover .tooltip {
+  opacity: 1;
+}
+.search:hover {
+  cursor: pointer;
+}
+
+.searchicon {
+  height: 24px;
+}
+/* FIXED BLOCK */
+.voicesearch {
+  height: 40px;
+  width: 40px;
+  border-radius: 20px;
+  border: none;
+  background-color: rgb(247, 248, 243);
+  
+  /* CRITICAL ADDITIONS */
+  position: relative;       /* Anchors the tooltip perfectly underneath */
+  display: flex;            /* Centers the microphone icon vertically */
+  justify-content: center;  /* Centers the microphone icon horizontally */
+  align-items: center;      /* Perfect alignment helper */
+}
+
+
+.voicesearch:hover {
+  cursor: pointer;
+}
+
+.voicesearchicon {
+  height: 24px;
+}
+
+.right {
+  width: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-right: 20px;
+  flex-shrink: 0;
+}
+
+.ham {
+  height: 24px;
+  margin-left: 24px;
+  margin-right: 24px;
+}
+.ytlogo {
+  height: 20px;
+}
+
+.uploadicon {
+  height: 24px;
+}
+
+.appsicon {
+  height: 24px;
+}
+
+.notificon {
+  height: 24px;
+}
+
+.channelpicicon {
+  height: 32px;
+  border-radius: 16px;
+}
+
+.ham:hover {
+  cursor: pointer;
+}
+.ytlogo:hover {
+  cursor: pointer;
+}
+.uploadicon:hover{
+  cursor: pointer;
+}
+.appsicon:hover{
+  cursor: pointer;
+}
+.notificon:hover{
+  cursor: pointer;
+}
+.channelpicicon:hover{
+  cursor: pointer;
+}
